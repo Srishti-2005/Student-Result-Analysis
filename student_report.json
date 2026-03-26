@@ -1,0 +1,13 @@
+{"StudentID":1,"Name":"Alice","School":"Central","Class":10,"Math":88.0,"Science":92.0,"English":79.0,"History":85.0,"Geography":90.0,"Total":434.0,"Average":86.8,"Grade":"A","Result":"Pass"}
+{"StudentID":2,"Name":"Bob","School":"Central","Class":10,"Math":76.0,"Science":64.0,"English":58.0,"History":70.0,"Geography":65.0,"Total":333.0,"Average":66.6,"Grade":"C","Result":"Pass"}
+{"StudentID":3,"Name":"Charlie","School":"Central","Class":10,"Math":93.0,"Science":88.0,"English":91.0,"History":90.0,"Geography":86.0,"Total":448.0,"Average":89.6,"Grade":"A","Result":"Pass"}
+{"StudentID":4,"Name":"Diana","School":"West","Class":10,"Math":59.0,"Science":72.0,"English":66.0,"History":58.0,"Geography":61.0,"Total":316.0,"Average":63.2,"Grade":"C","Result":"Pass"}
+{"StudentID":5,"Name":"Ethan","School":"West","Class":11,"Math":81.0,"Science":78.0,"English":84.0,"History":80.0,"Geography":77.0,"Total":400.0,"Average":80.0,"Grade":"A","Result":"Pass"}
+{"StudentID":6,"Name":"Fatima","School":"West","Class":11,"Math":45.0,"Science":52.0,"English":49.0,"History":50.0,"Geography":48.0,"Total":244.0,"Average":48.8,"Grade":"F","Result":"Pass"}
+{"StudentID":7,"Name":"George","School":"East","Class":11,"Math":68.0,"Science":74.0,"English":70.0,"History":69.0,"Geography":71.0,"Total":352.0,"Average":70.4,"Grade":"B","Result":"Pass"}
+{"StudentID":8,"Name":"Hana","School":"East","Class":11,"Math":99.0,"Science":94.0,"English":97.0,"History":96.0,"Geography":98.0,"Total":484.0,"Average":96.8,"Grade":"A+","Result":"Pass"}
+{"StudentID":9,"Name":"Ian","School":"East","Class":12,"Math":55.0,"Science":60.0,"English":57.0,"History":62.0,"Geography":59.0,"Total":293.0,"Average":58.6,"Grade":"D","Result":"Pass"}
+{"StudentID":10,"Name":"Jasmine","School":"Central","Class":12,"Math":72.0,"Science":69.0,"English":73.0,"History":68.0,"Geography":70.0,"Total":352.0,"Average":70.4,"Grade":"B","Result":"Pass"}
+{"StudentID":11,"Name":"Srishti","School":"Central","Class":12,"Math":78.0,"Science":95.0,"English":84.0,"History":45.0,"Geography":78.0,"Total":380.0,"Average":76.0,"Grade":"B","Result":"Pass"}
+{"StudentID":12,"Name":"Vikas","School":"West","Class":42,"Math":18.0,"Science":65.0,"English":78.0,"History":98.0,"Geography":null,"Total":259.0,"Average":51.8,"Grade":"D","Result":"Fail"}
+{"StudentID":"1CR23AI117","Name":"Srishti","School":"CMR","Class":"3rd year","Math":87.0,"Science":98.0,"English":89.0,"History":98.0,"Geography":98.0,"Total":470.0,"Average":94.0,"Grade":"A+","Result":"Pass"}

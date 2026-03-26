@@ -1,0 +1,14 @@
+StudentID,Name,School,Class,Math,Science,English,History,Geography,Total,Average,Grade,Result
+1,Alice,Central,10,88.0,92.0,79.0,85.0,90.0,434.0,86.8,A,Pass
+2,Bob,Central,10,76.0,64.0,58.0,70.0,65.0,333.0,66.6,C,Pass
+3,Charlie,Central,10,93.0,88.0,91.0,90.0,86.0,448.0,89.6,A,Pass
+4,Diana,West,10,59.0,72.0,66.0,58.0,61.0,316.0,63.2,C,Pass
+5,Ethan,West,11,81.0,78.0,84.0,80.0,77.0,400.0,80.0,A,Pass
+6,Fatima,West,11,45.0,52.0,49.0,50.0,48.0,244.0,48.8,F,Pass
+7,George,East,11,68.0,74.0,70.0,69.0,71.0,352.0,70.4,B,Pass
+8,Hana,East,11,99.0,94.0,97.0,96.0,98.0,484.0,96.8,A+,Pass
+9,Ian,East,12,55.0,60.0,57.0,62.0,59.0,293.0,58.6,D,Pass
+10,Jasmine,Central,12,72.0,69.0,73.0,68.0,70.0,352.0,70.4,B,Pass
+11,Srishti,Central,12,78.0,95.0,84.0,45.0,78.0,380.0,76.0,B,Pass
+12,Vikas,West,42,18.0,65.0,78.0,98.0,,259.0,51.8,D,Fail
+1CR23AI117,Srishti,CMR,3rd year,87.0,98.0,89.0,98.0,98.0,470.0,94.0,A+,Pass
